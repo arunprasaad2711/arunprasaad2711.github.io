@@ -1,5 +1,6 @@
 from pathlib import Path
 from typing import Dict, List
+from config_loader import load_site_config
 
 def generate_blog_listing_html(blog_structure: Dict[str, List[Path]], base_folder: str) -> str:
     """Generate HTML for blog listing with DaisyUI list components

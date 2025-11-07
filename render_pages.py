@@ -2,6 +2,7 @@ from jinja2 import Environment, FileSystemLoader
 from pathlib import Path
 from config_loader import load_site_config
 from blog_scanner import scan_blog_folders, generate_blog_listing_html
+from app_scanner import generate_app_listing_html
 
 def render_all_pages():
     """Render all pages from navigation config"""
@@ -13,6 +14,7 @@ def render_all_pages():
     env = Environment(loader=FileSystemLoader('templates'))
     base_template = env.get_template('base.html')
     blog_listing_template = env.get_template('blog_listing.html')
+    app_listing_template = env.get_template('app_listing.html')
     
     # Create output directory
     output_dir = Path('.')
@@ -41,6 +43,23 @@ def render_all_pages():
                 page=page,
                 blog_listing_html=blog_listing_html
             )
+        elif page.get('label') == "My Apps":
+            # print("I'm at Apps page")
+            # Scan for apps
+            app_listing_html = generate_app_listing_html()
+            # print(app_listing_html)
+            
+            # Render with app listing template
+            html = app_listing_template.render(
+                site=config['site'],
+                navigation=config['navigation'],
+                socials=config['socials'],
+                themes=config['themes'],
+                page=page,
+                app_listing_html=app_listing_html
+            ) 
+            # print(app_listing_html)
+            
         else:
             # Regular page without blog listing
             html = base_template.render(

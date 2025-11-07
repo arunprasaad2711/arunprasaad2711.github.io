@@ -1,0 +1,29 @@
+{
+  "board": {
+    "squareLength": 60,
+    "wallWidth": 1,
+    "fontSizes": {
+      "large": 30,
+      "medium": 12,
+      "small": 12
+    }
+  },
+  "colours": {
+    "white": "#FFFFFF",
+    "black": "#000000", 
+    "lightGrey": "#E1E1E1",
+    "midGrey": "#AFAFAF",
+    "darkGrey": "#191919",
+    "red": "#FF5F07",
+    "green": "#64C10B",
+    "blue": "#1E6AE6",
+    "teal": "#9DC5DD",
+    "yellow": "#FFDE15",
+    "gold": "#FFC305",
+    "orange": "#FD7F20",
+    "pathColour": "#FFFFFF",
+    "blockColour": "#000000",
+    "chessBoardDark01": "#CC8564",
+    "chessBoardLight01": "#FCDAB3"
+  }
+}

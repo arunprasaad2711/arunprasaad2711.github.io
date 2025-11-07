@@ -4,7 +4,7 @@
 site:
   author: Arun Prasaad Gunasekaran
   description: Personal website featuring writings, notes, code, and interactive applications
-  dev_mode: false # Set this to false when deploying the website to GitHub
+  dev_mode: false  # Set this to false when deploying the website to GitHub
   email: arunprasaad2711@gmail.com
   title: Fluidic Colours
   url: https://arunprasaad2711.github.io
@@ -57,7 +57,7 @@ navigation:
     image: images/AppsBanner.png
     message: Exploring algorithms through interactive visualizations
   file: apps.html
-  folder: Apps
+  folder:
   label: My Apps
 
 - banner:
@@ -112,3 +112,20 @@ themes:
 ## All the markdown files inside these folders will be automatically
 ## Rendered.
 blogfolders: [Devblogs, Writing, Coding, Notes, Resources]
+
+apps:
+- technology: Cocos Creator
+  items:
+  - name: Potion Maker
+    description: A simple UI interactive app for teaching kids counting days and calendar
+      months.
+    link: /Projects/CocosProjects/G1C44/web-mobile/index.html
+    date: Aug 2021
+    thumbnail: /images/apps/CocosProject/G1C44/StartScreen.jpg
+- technology: JavaScript
+  items:
+  - name: Simple Sudoku Solver
+    description: A simple UI frontend for a CSP based Sudoku Solver.
+    link: /Projects/JavaScript/SudokuKonvaJSFrontEnd/index.html
+    date: Sep 2025
+    thumbnail: /images/apps/JavaScript/SudokuFrontEnd/Thumbnail.png
