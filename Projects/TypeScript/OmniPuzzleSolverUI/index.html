@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>OmniSolver Frontend</title>
+  
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+  <script type="module" crossorigin src="/assets/index-CUG1_T87.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CIsWKMy-.css">
+</head>
+
+<body>
+
+
+  <div class="navbar bg-base-100 shadow-sm">
+    <a class="btn btn-ghost text-xl">OmniSolver</a>
+  </div>
+
+  <div class="min-h-screen flex flex-col md:flex-row bg-base-100">
+
+    <aside class="w-full md:w-64 bg-base-200 p-4 border-b md:border-b-0 md:border-r border-base-300">
+
+      <button class="btn btn-secondary" id="ClearButton">
+        <i class="fa-solid fa-eraser"></i>
+        Clear
+      </button>
+
+      <button class="btn btn-warning" id="ResetButton">
+        <i class="fa-solid fa-rotate"></i>
+        Reset
+      </button>
+
+      <fieldset class="fieldset">
+        <legend class="fieldset-legend">Pick the puzzle JSON file</legend>
+        <input type="file" class="file-input file-input-primary" accept=".json,application/json" id="PuzzleButton">
+        <label class="label">Check for errors before uploading</label>
+      </fieldset>
+
+      <button class="btn btn-success" id="DrawButton">
+        <i class="fa-solid fa-paintbrush"></i>
+        Draw
+      </button>
+
+      <button class="btn btn-error" id="SolveButton">
+        <i class="fa-solid fa-calculator"></i>
+        Solve
+      </button>
+
+      <!-- Icon on the left -->
+      <!-- <button class="btn btn-info" id="BackButton">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back
+      </button> -->
+
+      <!-- Icon on the right -->
+      <!-- <button class="btn btn-info" id="NextButton">
+        Next
+        <i class="fa-solid fa-arrow-right"></i>
+      </button> -->
+
+      <button class="btn btn-info" id="DownloadButton">
+        <i class="fa-solid fa-download"></i>
+        Download Result
+      </button>
+
+
+    </aside>
+
+    <main class="flex-1 min-w-0 overflow-auto p-6">
+      <canvas id="canvas">
+
+      </canvas>
+    </main>
+
+  </div>
+
+
+</body>
+
+</html>
