@@ -3,8 +3,9 @@
 ## Overall Data for the website
 site:
   author: Arun Prasaad Gunasekaran
-  description: Personal website featuring writings, notes, code, and interactive applications
-  dev_mode: true   # Set this to false when deploying the website to GitHub
+  description: Personal website featuring writings, notes, code, and interactive
+    applications
+  dev_mode: false  # Set this to false when deploying the website to GitHub
   email: arunprasaad2711@gmail.com
   title: Fluidic Colours
   url: https://arunprasaad2711.github.io
@@ -117,15 +118,16 @@ apps:
 - technology: Cocos Creator
   items:
   - name: Potion Maker
-    description: A simple UI interactive app for teaching kids counting days and calendar
-      months.
+    description: A simple UI interactive app for teaching kids counting days and
+      calendar months.
     link: /Projects/CocosProjects/G1C44/web-mobile/index.html
     date: Aug 2021
     thumbnail: /images/apps/CocosProject/G1C44/StartScreen.jpg
 - technology: TypeScript
   items:
   - name: Omni Puzzle Solver UI
-    description: A simple UI frontend for a CSP based Omni Solver that solves Sudoku, Sudoku variants, and Sudoku-adjacent puzzles.
+    description: A simple UI frontend for a CSP based Omni Solver that solves 
+      Sudoku, Sudoku variants, and Sudoku-adjacent puzzles.
     link: /Projects/TypeScript/OmniPuzzleSolverUI/index.html
     date: Dec 2026
     thumbnail: /images/apps/TypeScript/OmniPuzzleSolverUI/Thumbnail.png
